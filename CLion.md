@@ -2,6 +2,8 @@
 
 出现编写cmakeLists.txt文件，在项目目录下写好后，怎么include和add 打开文件都是not in project状态
 最后新建环境，在代码module 1新建cmakeLis.txt文件(与src目录同级)，include("../module2") 解决
+下次碰到这样的问题先这样做，不行的话就再重新新建环境git clone代码
+
 ```cmake
 project
     module2
